@@ -1,0 +1,58 @@
+// Export pages
+export '/pages/home_page/home_page_widget.dart' show HomePageWidget;
+export '/gestion_de_usuarios/usuario_crear/usuario_crear_widget.dart'
+    show UsuarioCrearWidget;
+export '/pages/productos/registrar_producto/registrar_producto_widget.dart'
+    show RegistrarProductoWidget;
+export '/gestion_de_usuarios/usuarios_editar/usuarios_editar_widget.dart'
+    show UsuariosEditarWidget;
+export '/pages/productos/editar_productoo/editar_productoo_widget.dart'
+    show EditarProductooWidget;
+export '/gestion_de_usuarios/usuarios_lista/usuarios_lista_widget.dart'
+    show UsuariosListaWidget;
+export '/atencion_cliente/historial_cliente/historial_cliente_widget.dart'
+    show HistorialClienteWidget;
+export '/gestion_de_usuarios/usuarios_inactivos/usuarios_inactivos_widget.dart'
+    show UsuariosInactivosWidget;
+export '/m_e_n_u_principal/m_e_n_u_principal_widget.dart'
+    show MENUPrincipalWidget;
+export '/pages/productos/menu_productos/menu_productos_widget.dart'
+    show MenuProductosWidget;
+export '/gestion_de_usuarios/menu_gestionusuarios/menu_gestionusuarios_widget.dart'
+    show MenuGestionusuariosWidget;
+export '/punto_de_venta/menu_puntodeventa/menu_puntodeventa_widget.dart'
+    show MenuPuntodeventaWidget;
+export '/pages/productos/reporte_inventario/reporte_inventario_widget.dart'
+    show ReporteInventarioWidget;
+export '/pages/productos/registrar_proveedor/registrar_proveedor_widget.dart'
+    show RegistrarProveedorWidget;
+export '/punto_de_venta/registra_venta/registra_venta_widget.dart'
+    show RegistraVentaWidget;
+export '/punto_de_venta/detalle_venta/detalle_venta_widget.dart'
+    show DetalleVentaWidget;
+export '/punto_de_venta/consultar_ventas1/consultar_ventas1_widget.dart'
+    show ConsultarVentas1Widget;
+export '/pages/productos/listado_de_productos/listado_de_productos_widget.dart'
+    show ListadoDeProductosWidget;
+export '/punto_de_venta/eliminar_venta/eliminar_venta_widget.dart'
+    show EliminarVentaWidget;
+export '/atencion_cliente/crear_ticket/crear_ticket_widget.dart'
+    show CrearTicketWidget;
+export '/atencion_cliente/historialde_tickets/historialde_tickets_widget.dart'
+    show HistorialdeTicketsWidget;
+export '/marketing/menu_marketing/menu_marketing_widget.dart'
+    show MenuMarketingWidget;
+export '/marketing/crear_marketing/crear_marketing_widget.dart'
+    show CrearMarketingWidget;
+export '/atencion_cliente/menu_de_tickets/menu_de_tickets_widget.dart'
+    show MenuDeTicketsWidget;
+export '/marketing/envio_marketing/envio_marketing_widget.dart'
+    show EnvioMarketingWidget;
+export '/marketing/lista_marketing/lista_marketing_widget.dart'
+    show ListaMarketingWidget;
+export '/marketing/estado_marketing/estado_marketing_widget.dart'
+    show EstadoMarketingWidget;
+export '/pages/productos/eliminar_producto/eliminar_producto_widget.dart'
+    show EliminarProductoWidget;
+export '/atencion_cliente/respuesta_ticket/respuesta_ticket_widget.dart'
+    show RespuestaTicketWidget;
